@@ -1,0 +1,23 @@
+:root {
+  --mc: #2E0C19;
+  --ic: #D72D5C;
+  --gray:  rgba(46 , 12, 25 ,0.5)
+}
+
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #F1EEE7;
+  color: var(--mc);
+
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+max-width: 1170px;
+margin: auto;
+}

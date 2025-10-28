@@ -1,0 +1,29 @@
+.header {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: white;
+}
+
+.header-contenu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.header .sign {
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--mc);
+}

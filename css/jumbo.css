@@ -1,0 +1,47 @@
+.jumbo {
+  background-image: url('../image/jumbo-image.jpg');
+  padding-top: 160px;
+  padding-bottom: 140px;
+}
+
+.jumbo-titre {
+  font-weight: 700;
+  padding-top: 48px;
+  text-align: center;
+}
+
+.jumbo-contenu {
+  text-align: center;
+  width: 80%;
+  margin: auto;
+}
+
+.recherche {
+  background-color: white;
+  padding: 6px;
+  border-radius: 60px;
+  display: inline-block;
+}
+
+.recherche input {
+  min-width: 400px;
+  border: none;
+  padding-left: 24px;
+  height: 48px;
+  border-radius: 60px;
+  outline: none;
+}
+
+.recherche button {
+  background-color: var(--ic);
+  border: none;
+  height: 48px;
+  width: 48px;
+  border-radius: 48px;
+  cursor: pointer;
+}
+
+.forms-wrapper {
+  display: flex;
+  justify-content: center;
+}
